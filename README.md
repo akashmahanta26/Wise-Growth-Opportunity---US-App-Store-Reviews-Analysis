@@ -1,5 +1,5 @@
 # Wise-Growth-Opportunity--US-App-Store-Reviews-Analysis
-**Wise has mentioned US as it's biggest market opporunity in the last 2 annual reports. So, most recent 500 reviews for US were scraped and this analysis was done.**
+**Wise has mentioned US as it's biggest market opporunity in the latest annual reports. So, most recent 500 reviews for US were scraped and this analysis was done.**
 
 # 💳 Wise — Product Analytics & Growth Opportunity Analysis
 
