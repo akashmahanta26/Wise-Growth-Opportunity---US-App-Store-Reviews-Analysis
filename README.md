@@ -15,8 +15,6 @@ The core Product Analytics question is:
 
 ---
 
-## 🎯 Business Problem
-
 Customer reviews contain valuable signals about:
 
 - Where customers experience friction
